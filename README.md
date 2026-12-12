@@ -1,8 +1,9 @@
+[README.md](https://github.com/user-attachments/files/36252506/README.md)
 # Estate — a 3D command center for your business and life
 
 Your whole business, built as a world you can walk into. Every part of your life is a **wing** of a 3D estate, every workstream is a **room**, and every room has its own task board, tools and sticky notes. Open it in a browser on your phone or laptop. No sign-up, no install.
 
-![The estate at night](assets/overview-clean.png)
+![The estate at night](overview-clean.png)
 
 > **Live demo:** open `index.html`, or turn on GitHub Pages (steps below) for a shareable link.
 > The demo shows a made-up owner, "Jordan", who runs a juice bar, freelance design work, a content channel, a detailing side hustle and an online store.
@@ -20,11 +21,11 @@ Your whole business, built as a world you can walk into. Every part of your life
 
 | Stock check | Sales | Sticky notes on the bed |
 |---|---|---|
-| ![](assets/room-stock.png) | ![](assets/room-sales.png) | ![](assets/room-notes.png) |
+| ![](room-stock.png) | ![](room-sales.png) | ![](room-notes.png) |
 
 | Client pipeline + payments | Task detail | Logistics yard with trucks |
 |---|---|---|
-| ![](assets/room-clients.png) | ![](assets/task-detail.png) | ![](assets/logistics-yard.png) |
+| ![](room-clients.png) | ![](task-detail.png) | ![](logistics-yard.png) |
 
 **Room tools**
 
@@ -47,7 +48,7 @@ Your whole business, built as a world you can walk into. Every part of your life
 
 | Phone map | Phone room | Phone "Me" |
 |---|---|---|
-| ![](assets/phone-map.png) | ![](assets/phone-room.png) | ![](assets/phone-me.png) |
+| ![](phone-map.png) | ![](phone-room.png) | ![](phone-me.png) |
 
 ---
 
