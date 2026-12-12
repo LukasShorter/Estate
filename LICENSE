@@ -1,0 +1,8 @@
+Copyright (c) 2026 Lukas Shorter. All rights reserved.
+
+This repository is published as a public demo. You may view the code and run the demo
+for personal evaluation. You may not copy, modify, redistribute, sell, or use this
+software or its designs to provide services to others without written permission
+from the copyright holder.
+
+Third-party libraries (three.js) are loaded from a CDN and remain under their own licenses.
