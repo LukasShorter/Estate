@@ -131,6 +131,6 @@ Tasks, notes, habits, stock and sales are saved in **your browser on your device
 
 I build custom estates for small businesses, creators and founders. You choose the wings, rooms, tools and style.
 
-**Contact:** _add your link here_
+**Contact:** Book a free 20-minute call → calendly.com/lukasshorter
 
 © 2026 Lukas Shorter. All rights reserved. See [LICENSE](LICENSE).
